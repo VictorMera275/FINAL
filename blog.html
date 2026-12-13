@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    <link rel="icon" type="image/png" href="img/conamulogo.jpg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+    <!-- NAVEGADOR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-uppercase text-success" href="index.html">
+                <i class="bi bi-leaf-fill me-2"></i>Conamu
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarPrincipal" aria-controls="navbarPrincipal" aria-expanded="false" aria-label="Alternar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarPrincipal">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="tienda.html">Tienda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contactos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active fw-semibold" aria-current="page" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">Noticias</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+  <!-- ENCABEZADO -->
+    <header class="bg-light py-5">
+        <div class="container text-center">
+            <h1 class="fw-bold text-uppercase">Nuestro Blog Culinario</h1>
+            <p class="text-muted mb-0">
+                Artículos, secretos de cocina casera, tips de preparación y cultura gastronómica peruana.
+            </p>
+        </div>
+    </header>
+
+  <!--  PRINCIPAL -->
+    <main class="bg-light pb-5 flex-grow-1">
+        <div class="container">
+            <div class="row g-4">
+
+                <!--  IZQUIERDA -->
+                <div class="col-12 col-lg-8">
+                    <h2 class="h4 fw-bold mb-4">Últimas Entradas</h2>
+
+                    <!-- Tarjeta 1 -->
+                    <article class="card border-0 shadow-sm mb-4 overflow-hidden">
+                        <div class="row g-0 align-items-center">
+                            <div class="col-12 col-md-4">
+                                <img src="img/flameado.jpg" class="img-fluid w-100 h-100 object-fit-cover" alt="Secretos del flameado en el Lomo Saltado">
+                            </div>
+                            <div class="col-12 col-md-8">
+                                <div class="card-body p-4">
+                                    <h3 class="h5 card-title fw-bold">Cómo Lograr el Punto Exacto del Flameado en el Wok</h3>
+                                    <p class="card-text text-muted small">
+                                        Una guía práctica sobre temperatura del aceite, cortes de carne y tiempos de salteado para mantener los vegetales crocantes y jugosos.
+                                    </p>
+                                    <p class="card-text small text-secondary mb-3">
+                                        <i class="bi bi-calendar3 me-1"></i> Publicado el 15 de Octubre, 2026
+                                    </p>
+                                    <button type="button" class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalArticulo1">
+                                        <i class="bi bi-book-half me-1"></i> Leer Artículo Completo
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Tarjeta 2 -->
+                    <article class="card border-0 shadow-sm mb-4 overflow-hidden">
+                        <div class="row g-0 align-items-center">
+                            <div class="col-12 col-md-4">
+                                <img src="img/aji amarillo.jpg" class="img-fluid w-100 h-100 object-fit-cover" alt="Variedades de ajíes peruanos en la cocina">
+                            </div>
+                            <div class="col-12 col-md-8">
+                                <div class="card-body p-4">
+                                    <h3 class="h5 card-title fw-bold">Ají Amarillo, Mirasol y Panca: ¿Cuál Elegir en Cada Guiso?</h3>
+                                    <p class="card-text text-muted small">
+                                        Aprende a diferenciar el aroma, nivel de picor y color que aporta cada ají tradicional peruano y cómo blanquearlos correctamente en casa.
+                                    </p>
+                                    <p class="card-text small text-secondary mb-3">
+                                        <i class="bi bi-calendar3 me-1"></i> Publicado el 2 de Noviembre, 2026
+                                    </p>
+                                    <button type="button" class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#modalArticulo2">
+                                        <i class="bi bi-book-half me-1"></i> Leer Artículo Completo
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                
+                </div>
+
+                <!--  DERECHA  -->
+                <aside class="col-12 col-lg-4">
+                    <h2 class="h4 fw-bold mb-4">Temas Frecuentes</h2>
+
+                    <div class="list-group shadow-sm mb-4">
+                        <a href="#modalArticulo1" data-bs-toggle="modal" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center py-3">
+                        <span><i class="bi bi-fire text-danger me-2"></i> Técnicas de Cocina Criolla</span>
+                        <span class="small text-muted fw-semibold">(14 artículos)</span>
+                        </a>
+                        <a href="#modalArticulo2" data-bs-toggle="modal" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center py-3">
+                        <span><i class="bi bi-basket2 text-success me-2"></i> Insumos del Perú</span>
+                        <span class="small text-muted fw-semibold">(8 artículos)</span>
+                        </a>
+                        <a href="#modalArticulo3" data-bs-toggle="modal" class="list-group-item list-group-item-action d-flex justify-content-between align-items-center py-3">
+                        <span><i class="bi bi-cup-hot text-warning me-2"></i> Bebidas y Maridaje</span>
+                        <span class="small text-muted fw-semibold">(21 artículos)</span>
+                        </a>
+                    </div>
+
+                    <div class="card border-0 shadow-sm p-4">
+                        <h3 class="h5 fw-bold mb-3">
+                        <i class="bi bi-heart-pulse text-danger me-1"></i> Sobre Nuestra Pasión
+                        </h3>
+                        <p class="small text-muted mb-3">
+                        Somos cocineros y amantes de la gastronomía peruana dedicados a compartir recetas caseras, insumos frescos y el trabajo de productores locales.
+                        </p>
+                        <a href="nosotros.html" class="btn btn-dark btn-sm">
+                        <i class="bi bi-people me-1"></i> Conoce al equipo
+                        </a>
+                    </div>
+                </aside>
+
+            </div>
+        </div>
+    </main>
+
+  <!-- ARTÍCULOS -->
+  <!-- 1 -->
+    <div class="modal fade" id="modalArticulo1" tabindex="-1" aria-labelledby="modalArticulo1Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                <h4 class="modal-title h5 fw-bold" id="modalArticulo1Label">Cómo Lograr el Punto Exacto del Flameado en el Wok</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="imagen/blog-1.jpg" class="img-fluid rounded mb-3" alt="Flameado en el wok">
+                    <p class="small text-secondary mb-3"><i class="bi bi-calendar3 me-1"></i> 15 de Octubre, 2026 — Por Sofía Mendoza</p>
+                    <p class="small text-muted">
+                        El secreto de un buen saltado está en el control del fuego alto y en no sobrecargar la sartén. Sellar la carne por tandas evita que suelte sus jugos antes de tiempo y permite que conserve toda su suavidad.
+                    </p>
+                    <p class="small text-muted mb-0">
+                        Al incorporar la cebolla roja en gajos gruesos y el tomate al final, logramos que mantengan su textura firme mientras absorben el aroma del sillao, el vinagre tinto y el culantro fresco.
+                    </p>
+                </div>
+                <div class="modal-footer">
+                <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+  <!-- 2 -->
+    <div class="modal fade" id="modalArticulo2" tabindex="-1" aria-labelledby="modalArticulo2Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                <h4 class="modal-title h5 fw-bold" id="modalArticulo2Label">Ají Amarillo, Mirasol y Panca: ¿Cuál Elegir en Cada Guiso?</h4>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                <img src="imagen/blog-2.jpg" class="img-fluid rounded mb-3" alt="Ajíes peruanos tradicionales">
+                <p class="small text-secondary mb-3"><i class="bi bi-calendar3 me-1"></i> 2 de Noviembre, 2026 — Por Diego Quispe</p>
+                <p class="small text-muted">
+                    El ají amarillo fresco aporta notas frutales y un color dorado brillante ideal para cremas como la huancaína o el ají de gallina. Al retirar venas y pepas y blanquearlo dos veces, se obtiene un sabor limpio sin exceso de picor.
+                </p>
+                <p class="small text-muted mb-0">
+                    Por su parte, el ají panca deshidratado ofrece un matiz ahumado y profundo indispensable para aderezos de carnes, estofados y anticuchos.
+                </p>
+                </div>
+                <div class="modal-footer">
+                <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+  <!-- 3 -->
+    <div class="modal fade" id="modalArticulo3" tabindex="-1" aria-labelledby="modalArticulo3Label" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title h5 fw-bold" id="modalArticulo3Label">Infusiones y Refrescos Naturales para Acompañar tu Almuerzo</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <img src="imagen/blog-3.jpg" class="img-fluid rounded mb-3" alt="Refrescos naturales Conamu">
+                    <p class="small text-secondary mb-3"><i class="bi bi-calendar3 me-1"></i> 24 de Noviembre, 2026 — Por Sofía Mendoza</p>
+                    <p class="small text-muted">
+                        Hervir el maíz morado junto con cáscara de piña, manzana y especias enteras durante 45 minutos permite extraer sus antioxidantes naturales y lograr un sabor intenso sin necesidad de saborizantes artificiales.
+                    </p>
+                    <p class="small text-muted mb-0">
+                        Para opciones más ligeras, la limonada de hierba luisa combina propiedades digestivas con una acidez refrescante perfecta para platos criollos.
+                    </p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p class="mb-0 small">Conamu — Pasión por la buena comida.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
+</body>
+</html>

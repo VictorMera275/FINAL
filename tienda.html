@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda</title>
+    <link rel="icon" type="image/png" href="img/conamulogo.jpg">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-9ndCyUaIbzAi2FUVXJi0CjmCapSmO7SnpJef0486qhLnuZ2cdeRhO02iuK6FUUVM" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+    
+    <!-- NAVEGADOR -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white border-bottom sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold text-uppercase text-success" href="index.html">
+                <i class="bi bi-leaf-fill me-2"></i>Conamu
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarPrincipal" aria-controls="navbarPrincipal" aria-expanded="false" aria-label="Alternar navegación">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarPrincipal">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nosotros.html">Nosotros</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active fw-semibold" aria-current="page" href="tienda.html">Tienda</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contacto.html">Contactos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="blog.html">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="noticias.html">Noticias</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ENCABEZADO  -->
+    <header class="bg-light pt-5 pb-4">
+        <div class="container text-center">
+            <h1 class="fw-bold text-uppercase">Nuestra Carta y Productos</h1>
+            <p class="text-muted mb-3">
+                Explora nuestra selección de platos caseros preparados al momento, bebidas naturales y packs listos para llevar.
+            </p>
+            <button type="button"
+                    class="btn btn-outline-secondary btn-sm"
+                    data-bs-toggle="popover"
+                    data-bs-placement="bottom"
+                    data-bs-title="Cobertura y Tiempos de Entrega"
+                    data-bs-content="Realizamos envíos en Lima Metropolitana en un rango de 30 a 45 minutos. Envío gratis por pedidos mayores a S/ 50.00.">
+                <i class="bi bi-truck me-1"></i> Información de Envío
+            </button>
+        </div>
+    </header>
+
+    <main class="bg-light pb-5 flex-grow-1">
+        <div class="container">
+
+            <ul class="nav nav-tabs mb-4" id="tiendaTabs" role="tablist">
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link active fw-semibold" id="platos-tab" data-bs-toggle="tab" data-bs-target="#platos-pane" type="button" role="tab" aria-controls="platos-pane" aria-selected="true">
+                        <i class="bi bi-egg-fried me-1"></i> Platos de Fondo
+                    </button>
+                </li>
+                <li class="nav-item" role="presentation">
+                    <button class="nav-link fw-semibold" id="bebidas-tab" data-bs-toggle="tab" data-bs-target="#bebidas-pane" type="button" role="tab" aria-controls="bebidas-pane" aria-selected="false">
+                        <i class="bi bi-cup-straw me-1"></i> Bebidas y Postres
+                    </button>
+                </li>
+            </ul>
+
+            <div class="tab-content" id="tiendaTabsContent">
+
+                <!-- PLATOS -->
+                <div class="tab-pane fade show active" id="platos-pane" role="tabpanel" aria-labelledby="platos-tab" tabindex="0">
+                    <h2 class="h5 fw-bold mb-4">Categoría Platos Criollos y de Casa</h2>
+                    <div class="row g-4">
+
+                        <!-- Plato 1 -->
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <img src="img/images.jpg" class="card-img-top img-fluid" alt="Lomo Saltado Clásico Conamu">
+                                <div class="card-body text-center d-flex flex-column">
+                                    <h3 class="h5 card-title fw-bold">Lomo Saltado Clásico</h3>
+                                    <p class="card-text text-muted small flex-grow-1">
+                                        Trozos de lomo fino flameados al wok con cebolla roja, tomate, papas amarillas crocantes y arroz con choclo.
+                                    </p>
+                                    <div class="d-flex justify-content-between align-items-center pt-3 border-top mt-2">
+                                        <span class="fw-bold text-success fs-5">S/ 32.00</span>
+                                        <div>
+                                            <button type="button"
+                                                    class="btn btn-primary btn-sm me-1"
+                                                    data-bs-toggle="tooltip"
+                                                    data-bs-placement="top"
+                                                    data-bs-title="Porción abundante de 450g. Incluye ají de la casa.">
+                                                <i class="bi bi-info-circle"></i>
+                                            </button>
+                                            <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto1">
+                                                Ficha
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Plato 2 -->
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <img src="img/aji de gallina.jpg" class="card-img-top img-fluid" alt="Ají de Gallina Tradicional Conamu">
+                                <div class="card-body text-center d-flex flex-column">
+                                    <h3 class="h5 card-title fw-bold">Ají de Gallina Tradicional</h3>
+                                    <p class="card-text text-muted small flex-grow-1">
+                                        Pechuga deshilachada en crema de ají amarillo y pecanas, acompañada de papa sancochada, huevo y aceituna.
+                                    </p>
+                                    <div class="d-flex justify-content-between align-items-center pt-3 border-top mt-2">
+                                        <span class="fw-bold text-success fs-5">S/ 26.00</span>
+                                        <div>
+                                            <button type="button"
+                                                    class="btn btn-primary btn-sm me-1"
+                                                    data-bs-toggle="tooltip"
+                                                    data-bs-placement="top"
+                                                    data-bs-title="Nivel de picante suave. Apto para toda la familia.">
+                                                <i class="bi bi-info-circle"></i>
+                                            </button>
+                                            <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto2">
+                                                Ficha
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Plato 3 -->
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <img src="img/arroz con pollo.jpg" class="card-img-top img-fluid" alt="Arroz con Pollo y Papa a la Huancaína">
+                                <div class="card-body text-center d-flex flex-column">
+                                    <h3 class="h5 card-title fw-bold">Arroz con Pollo Norteño</h3>
+                                    <p class="card-text text-muted small flex-grow-1">
+                                        Presa dorada sobre arroz verde al culantro y chicha de jora, servido con salsa criolla y papa a la huancaína.
+                                    </p>
+                                    <div class="d-flex justify-content-between align-items-center pt-3 border-top mt-2">
+                                        <span class="fw-bold text-success fs-5">S/ 28.00</span>
+                                        <div>
+                                            <button type="button"
+                                                    class="btn btn-primary btn-sm me-1"
+                                                    data-bs-toggle="tooltip"
+                                                    data-bs-placement="top"
+                                                    data-bs-title="Incluye porción extra de crema huancaína casera.">
+                                                <i class="bi bi-info-circle"></i>
+                                            </button>
+                                            <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto3">
+                                                Ficha
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <!-- BEBIDAS  -->
+                <div class="tab-pane fade" id="bebidas-pane" role="tabpanel" aria-labelledby="bebidas-tab" tabindex="0">
+                    <h2 class="h5 fw-bold mb-4">Categoría Bebidas Naturales y Postres</h2>
+                    <div class="row g-4">
+
+                        <!-- Bebida 1 -->
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <img src="img/chicha.jpg" class="card-img-top img-fluid" alt="Chicha Morada Artesanal 1L">
+                                <div class="card-body text-center d-flex flex-column">
+                                    <h3 class="h5 card-title fw-bold">Chicha Morada Artesanal (1L)</h3>
+                                    <p class="card-text text-muted small flex-grow-1">
+                                        Hervida con maíz morado seleccionado, piña, manzana, canela, clavo de olor y un toque fresco de limón.
+                                    </p>
+                                    <div class="d-flex justify-content-between align-items-center pt-3 border-top mt-2">
+                                        <span class="fw-bold text-success fs-5">S/ 14.00</span>
+                                        <div>
+                                            <button type="button"
+                                                    class="btn btn-primary btn-sm me-1"
+                                                    data-bs-toggle="tooltip"
+                                                    data-bs-placement="top"
+                                                    data-bs-title="Botella de 1 litro. Rinde para 4 vasos.">
+                                                <i class="bi bi-info-circle"></i>
+                                            </button>
+                                            <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto4">
+                                                Ficha
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bebida 2 -->
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <img src="img/suspiro.jpg" class="card-img-top img-fluid" alt="Suspiro a la Limeña Conamu">
+                                <div class="card-body text-center d-flex flex-column">
+                                    <h3 class="h5 card-title fw-bold">Suspiro a la Limeña</h3>
+                                    <p class="card-text text-muted small flex-grow-1">
+                                        Manjar blanco cremoso de yemas coronado con merengue suave al oporto y canela molida.
+                                    </p>
+                                    <div class="d-flex justify-content-between align-items-center pt-3 border-top mt-2">
+                                        <span class="fw-bold text-success fs-5">S/ 12.00</span>
+                                        <div>
+                                            <button type="button"
+                                                class="btn btn-primary btn-sm me-1"
+                                                data-bs-toggle="tooltip"
+                                                data-bs-placement="top"
+                                                data-bs-title="Presentación individual refrigerada de 180g.">
+                                                <i class="bi bi-info-circle"></i>
+                                            </button>
+                                            <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto5">
+                                                Ficha
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bebida 3 -->
+                        <div class="col-12 col-md-6 col-lg-4">
+                            <div class="card h-100 border-0 shadow-sm">
+                                <img src="img/limonada.jpg" class="card-img-top img-fluid" alt="Limonada de Hierba Luisa 1L">
+                                <div class="card-body text-center d-flex flex-column">
+                                    <h3 class="h5 card-title fw-bold">Limonada de Hierba Luisa (1L)</h3>
+                                    <p class="card-text text-muted small flex-grow-1">
+                                        Infusión aromática de hierba luisa fresca mezclada con jugo de limón recién exprimido y hielo.
+                                    </p>
+                                 <div class="d-flex justify-content-between align-items-center pt-3 border-top mt-2">
+                                        <span class="fw-bold text-success fs-5">S/ 13.00</span>
+                                        <div>
+                                            <button type="button"
+                                                    class="btn btn-primary btn-sm me-1"
+                                                    data-bs-toggle="tooltip"
+                                                    data-bs-placement="top"
+                                                    data-bs-title="Disponible con azúcar rubia o stevia natural.">
+                                                <i class="bi bi-info-circle"></i>
+                                            </button>
+                                            <button type="button" class="btn btn-outline-secondary btn-sm" data-bs-toggle="modal" data-bs-target="#modalProducto6">
+                                                Ficha
+                                            </button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- 1 -->
+    <div class="modal fade" id="modalProducto1" tabindex="-1" aria-labelledby="modalProducto1Label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title h5 fw-bold" id="modalProducto1Label">Ficha: Lomo Saltado Clásico</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="small text-muted">
+                        Preparado al instante a fuego alto para conservar el ahumado tradicional del wok. Incluye porción de arroz blanco con choclo desgranado y papas amarillas fritas al momento.
+                    </p>
+                    <ul class="small mb-0">
+                        <li><strong>Tiempo de preparación:</strong> 15 minutos</li>
+                        <li><strong>Presentación:</strong> Empaque térmico biodegradable</li>
+                        <li><strong>Precio:</strong> S/ 32.00</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="contacto.html" class="btn btn-success btn-sm"><i class="bi bi-bag-check me-1"></i> Hacer Pedido</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 2 -->
+    <div class="modal fade" id="modalProducto2" tabindex="-1" aria-labelledby="modalProducto2Label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title h5 fw-bold" id="modalProducto2Label">Ficha: Ají de Gallina Tradicional</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="small text-muted">
+                        Receta casera elaborada con pasta de ají amarillo sin venas, queso parmesano, pecanas tostadas y pechuga de pollo deshilachada a mano.
+                    </p>
+                    <ul class="small mb-0">
+                        <li><strong>Tiempo de preparación:</strong> 12 minutos</li>
+                        <li><strong>Guarnición:</strong> Arroz blanco, papa amarilla, huevo y aceituna de botija</li>
+                        <li><strong>Precio:</strong> S/ 26.00</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="contacto.html" class="btn btn-success btn-sm"><i class="bi bi-bag-check me-1"></i> Hacer Pedido</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3 -->
+    <div class="modal fade" id="modalProducto3" tabindex="-1" aria-labelledby="modalProducto3Label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title h5 fw-bold" id="modalProducto3Label">Ficha: Arroz con Pollo Norteño</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="small text-muted">
+                        Cocido lentamente con culantro fresco licuado, arvejas, zanahoria, pimiento y un toque de chicha de jora artesanal.
+                    </p>
+                    <ul class="small mb-0">
+                        <li><strong>Tiempo de preparación:</strong> 15 minutos</li>
+                        <li><strong>Incluye:</strong> Papa a la huancaína y zarza criolla</li>
+                        <li><strong>Precio:</strong> S/ 28.00</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="contacto.html" class="btn btn-success btn-sm"><i class="bi bi-bag-check me-1"></i> Hacer Pedido</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4 -->
+    <div class="modal fade" id="modalProducto4" tabindex="-1" aria-labelledby="modalProducto4Label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title h5 fw-bold" id="modalProducto4Label">Ficha: Chicha Morada Artesanal (1L)</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="small text-muted">
+                        Bebida 100% natural sin preservantes ni colorantes artificiales, preparada diariamente en nuestra cocina.
+                    </p>
+                    <ul class="small mb-0">
+                        <li><strong>Capacidad:</strong> 1000 ml (Botella sellada)</li>
+                        <li><strong>Temperatura:</strong> Servida fría</li>
+                        <li><strong>Precio:</strong> S/ 14.00</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="contacto.html" class="btn btn-success btn-sm"><i class="bi bi-bag-check me-1"></i> Hacer Pedido</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5 -->
+    <div class="modal fade" id="modalProducto5" tabindex="-1" aria-labelledby="modalProducto5Label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title h5 fw-bold" id="modalProducto5Label">Ficha: Suspiro a la Limeña</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="small text-muted">
+                        Postre tradicional limeño elaborado con leche fresca reducida, yemas seleccionadas y merengue italiano aromatizado con vino oporto.
+                    </p>
+                    <ul class="small mb-0">
+                        <li><strong>Porción:</strong> 180 gramos</li>
+                        <li><strong>Conservación:</strong> Mantener refrigerado</li>
+                        <li><strong>Precio:</strong> S/ 12.00</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="contacto.html" class="btn btn-success btn-sm"><i class="bi bi-bag-check me-1"></i> Hacer Pedido</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!--6 -->
+    <div class="modal fade" id="modalProducto6" tabindex="-1" aria-labelledby="modalProducto6Label" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h4 class="modal-title h5 fw-bold" id="modalProducto6Label">Ficha: Limonada de Hierba Luisa (1L)</h4>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="small text-muted">
+                        Refrescante combinación de hojas frescas de hierba luisa infusionadas con jugo de limón sutil recién exprimido.
+                    </p>
+                    <ul class="small mb-0">
+                        <li><strong>Capacidad:</strong> 1000 ml (Botella sellada)</li>
+                        <li><strong>Opciones:</strong> Endulzado tradicional o sin azúcar</li>
+                        <li><strong>Precio:</strong> S/ 13.00</li>
+                    </ul>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Cerrar</button>
+                    <a href="contacto.html" class="btn btn-success btn-sm"><i class="bi bi-bag-check me-1"></i> Hacer Pedido</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p class="mb-0 small">Conamu — Pasión por la buena comida.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5.3 Bundle JS (Incluye Popper para Tooltips y Popovers) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js" integrity="sha384-geWF76RCwLtnZ8qwWowPQNguL3RmwHVBC9FhGdlKrxdiJJigb/j/68SIy3Te4Bkz" crossorigin="anonymous"></script>
+
+    <!-- Inicialización obligatoria de Tooltips y Popovers (Rúbrica pág. 6) -->
+    <script>
+        const tooltipTriggerList = document.querySelectorAll('[data-bs-toggle="tooltip"]');
+        const tooltipList = [...tooltipTriggerList].map(tooltipTriggerEl => new bootstrap.Tooltip(tooltipTriggerEl));
+
+        const popoverTriggerList = document.querySelectorAll('[data-bs-toggle="popover"]');
+        const popoverList = [...popoverTriggerList].map(popoverTriggerEl => new bootstrap.Popover(popoverTriggerEl));
+    </script>
+</body>
+</html>

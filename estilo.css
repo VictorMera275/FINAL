@@ -1,0 +1,53 @@
+:root {
+  --conamu-verde: #198754;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+  background-color: #f8f9fa;
+}
+
+.navbar-brand {
+  letter-spacing: 0.5px;
+}
+
+.carousel-item img {
+  height: 480px;
+  object-fit: cover;
+  filter: brightness(0.72);
+}
+
+@media (max-width: 768px) {
+  .carousel-item img {
+    height: 290px;
+  }
+}
+
+
+.caja{
+    text-align: center;
+    padding: 5px;
+  
+}
+
+.foto {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.img-blog {
+  height: 100%;
+  min-height: 210px;
+  object-fit: cover;
+}
+.card-img-top {
+  height: 240px;
+  object-fit: cover;
+  object-position: center;
+}
